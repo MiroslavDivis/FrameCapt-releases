@@ -3,6 +3,17 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.7 – 1 December 2026
+
+- **Crop and cut out**: new layout tools – crop to a rectangle, or cut out a horizontal or vertical strip (e.g. from a long scrolling capture) and the rest joins up. Annotations move with the picture and blur masks keep covering.
+- **Paste next to or instead**: in the Open image menu choose whether pasted or dropped pictures go next to the capture or replace it (Ctrl+Shift+V does the other once); "Use only this picture" keeps just one picture. Ctrl+Z brings the previous capture back.
+- **Pin**: while pinned, every new capture is added next to the current one – collect several captures in one picture.
+- **Step numbers** start at 1 for each colour (continuous numbering is still in the tool's menu).
+- Choosing a colour no longer recolours the annotation you drew last.
+- Handles outside the image (e.g. the tip of a callout) can be grabbed and moved.
+- An unfinished capture is offered in a strip under the start bar after a restart.
+- Redesigned, clearer toolbar icons.
+
 ## 1.1.6 – 27 November 2026
 
 - **Combine captures**: a picture placed left of or above the capture now enlarges the canvas on that side – you can draw on it and it is saved complete.
