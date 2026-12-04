@@ -3,6 +3,12 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.8 – 4 December 2026
+
+- **Simpler toolbar**: the Crop and Cut out a strip tools are gone – one toolbar button fewer.
+- **Pin**: a new capture added next to a pinned one keeps its real size, even when it is wide (before, captures wider than about 60 % of the screen were shrunk). Opened or pasted photos are still fitted to the screen.
+- **Step numbers with the rainbow colour** count up (1, 2, 3 …) instead of starting at 1 for every new colour.
+
 ## 1.1.7 – 1 December 2026
 
 - **Crop and cut out**: new layout tools – crop to a rectangle, or cut out a horizontal or vertical strip (e.g. from a long scrolling capture) and the rest joins up. Annotations move with the picture and blur masks keep covering.
