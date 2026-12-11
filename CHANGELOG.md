@@ -3,6 +3,12 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.9 – 11 December 2026
+
+- **Rotate shapes**: drag the round handle above a selected shape (hold Shift to snap to 15°), or right-click to rotate by 90° or reset.
+- **Move shapes with the arrow keys**: a selected or just drawn shape moves 1 px (Shift: 10 px); holding the key is a single undo step.
+- **Privacy settings**: a new Privacy page in Settings. You can choose to share usage statistics without identifiers to help improve FrameCapt – it is off unless you allow it, and you can see exactly what was sent.
+
 ## 1.1.8 – 4 December 2026
 
 - **Simpler toolbar**: the Crop and Cut out a strip tools are gone – one toolbar button fewer.
