@@ -3,6 +3,10 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.10 – 11 December 2026
+
+- **Smoother look**: the start bar and the unfinished-capture strip now have clean, smooth rounded corners instead of jagged edges with a dark outline.
+
 ## 1.1.9 – 11 December 2026
 
 - **Rotate shapes**: drag the round handle above a selected shape (hold Shift to snap to 15°), or right-click to rotate by 90° or reset.
