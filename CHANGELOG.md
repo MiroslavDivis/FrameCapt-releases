@@ -3,6 +3,10 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.13 – 14 December 2026
+
+- **Simpler shape menu**: the Rounded rectangle tool is removed – use Rectangle or Ellipse instead. Older captures that contain it still open normally.
+
 ## 1.1.12 – 14 December 2026
 
 - **Smoother cursor**: scrolling capture and window selection put less load on the system, so the mouse pointer moves more smoothly, and Print Screen starts a capture more reliably.
