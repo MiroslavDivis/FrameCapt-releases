@@ -3,6 +3,19 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.14 – 15 December 2026
+
+- **Save straight to Google Drive (Pro)**: each save profile can save into its own cloud folder, FrameCapt/<profile name>, ready to share with your team.
+  *How to use:* Settings → Profiles & folders → Change folder → Connect Google Drive, then sign in with your Google account. Renaming the profile saves later captures into a folder with the new name. Sign out in the same menu.
+- **Synced cloud folders**: folders of OneDrive, SharePoint and Teams libraries, Google Drive for desktop, Dropbox, iCloud, Box and other services installed on the PC are offered under Change folder – with several services, each has its own submenu.
+- **Offline mode for companies**: the installer option "Offline mode" (or the policy `HKLM\SOFTWARE\Policies\FrameCapt\OfflineMode = 1`) turns off cloud saving, update checks and usage statistics on all computers.
+- **Mouse wheel**: zooms normal captures and scrolls captures taller than the screen; Ctrl + wheel does the opposite. Choose another behaviour in Settings → General → Mouse wheel in the editor. Over the zoom badge the wheel always zooms.
+- **Move and reset the view**: hold the middle mouse button to move the picture; right-click anywhere in the picture returns to the default view.
+- **Annotations stay in place**: rotating or cropping the picture with the lever now keeps arrows, shapes and text exactly where they belong.
+- **Blue is the default colour** and the first colour in the palette.
+- **What's new**: after an update FrameCapt shows a short summary of the changes once.
+- **Free edition**: saved and copied captures carry a small, unobtrusive framecapt.com label; Pro and Enterprise remove it.
+
 ## 1.1.13 – 14 December 2026
 
 - **Simpler shape menu**: the Rounded rectangle tool is removed – use Rectangle or Ellipse instead. Older captures that contain it still open normally.
