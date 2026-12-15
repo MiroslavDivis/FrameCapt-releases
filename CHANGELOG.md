@@ -3,6 +3,11 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.1.15 – 15 December 2026
+
+- **Scrolling capture of a region**: under the bar choose **Window** or **Region** – click it or press the Tab key. With Region you drag just the part that should scroll, for example a web page without the browser toolbars. FrameCapt remembers your choice.
+- **Automatic updates** (installer version from framecapt.com): a new version is downloaded and checked in the background and installed while you are not using FrameCapt. Turn it off in Settings → General → Updates. The Microsoft Store version keeps updating through the Store.
+
 ## 1.1.14 – 15 December 2026
 
 - **Save straight to Google Drive (Pro)**: each save profile can save into its own cloud folder, FrameCapt/<profile name>, ready to share with your team.
