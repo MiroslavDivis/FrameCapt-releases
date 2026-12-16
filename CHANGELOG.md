@@ -3,6 +3,16 @@
 Downloads: [Microsoft Store](https://apps.microsoft.com/detail/9NGWMW4C9QJM) (updates automatically) ·
 [Releases](https://github.com/MiroslavDivis/FrameCapt-releases/releases) · [framecapt.com](https://www.framecapt.com)
 
+## 1.2.0 – 16 December 2026
+
+- **Screen recording**: press **6** in the capture bar (or choose **Record**) and record a region, a window or the whole screen to MP4. Drag the region just like for a screenshot. Sound from the PC and your microphone are recorded together; pick the microphone in the panel.
+- **Quality to suit the video**: **E-mail** (720p, small file), **Standard** (1080p, 30 frames per second) or **High** (full resolution, 60 frames per second, Pro). On less powerful PCs, E-mail and Standard keep the recording smooth.
+- **The control bar stays out of the video**: pause, mute the microphone, finish or discard the recording – the bar is visible to you, not in the recording. A 3-2-1 countdown and a red frame show what is being recorded.
+- **Play and save right away**: the finished recording plays in FrameCapt, with volume control. Rename it, save it with **1**–**9** into a save profile or straight to Google Drive (FrameCapt checks the free space first), copy it as a file into an e-mail or chat, or open it in another app.
+- **Free edition**: recordings are up to 2 minutes long and carry the small framecapt.com label. Pro records without a time limit and in High quality.
+- **Measure tool**: the length label sits beside the line and no longer covers it.
+- **File names from window titles**: titles that start with a space or a dash no longer create file names that OneDrive refuses.
+
 ## 1.1.15 – 15 December 2026
 
 - **Scrolling capture of a region**: under the bar choose **Window** or **Region** – click it or press the Tab key. With Region you drag just the part that should scroll, for example a web page without the browser toolbars. FrameCapt remembers your choice.

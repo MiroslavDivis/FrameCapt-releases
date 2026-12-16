@@ -1,9 +1,10 @@
 # FrameCapt
 
-Clear, consistent screenshots for your whole team – a native screenshot and annotation tool for
-Windows 10 and 11. Capture a region, a window, the full screen or a whole **scrolling page**, add arrows,
+Clear, consistent screenshots for your whole team – a native screenshot, screen recording and annotation
+tool for Windows 10 and 11. Capture a region, a window, the full screen or a whole **scrolling page**, add arrows,
 numbered steps, callouts and privacy masks, and save into the right folder with one key.
-Everything stays on your PC – no cloud, no account.
+**Record the screen** too: a region, a window or the whole screen to MP4, with PC sound and microphone.
+No account needed, and we never see your captures.
 
 **Website:** [www.framecapt.com](https://www.framecapt.com) · **Support:** support@framecapt.com
 
