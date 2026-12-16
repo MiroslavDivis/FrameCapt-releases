@@ -12,9 +12,8 @@ This repository contains the public releases and the list of changes. The source
 
 | | |
 | --- | --- |
-| ![Scrolling capture](images/scrolling-capture.jpg)<br>**Scrolling capture** – a whole page in one image | ![Step-by-step guides](images/editor-annotated.jpg)<br>**Step-by-step guides** – numbered steps, callouts, arrows |
-| ![Privacy masks](images/privacy-mask.jpg)<br>**Privacy masks** – hidden permanently in the saved file | ![Save folders](images/save-profile.jpg)<br>**One-key save** – up to 10 folders |
-| ![Combine captures](images/combine.jpg)<br>**Combine captures** – compare before and after | ![Straighten](images/straighten.jpg)<br>**Straighten** – fix a crooked photo with one drag |
+| ![Scrolling capture](images/scrolling-capture.png)<br>**Scrolling capture** – a whole page in one image | ![Screen recording](images/screen-recording.png)<br>**Screen recording** – region, window or screen to MP4 |
+| ![One-key save](images/one-key-save.png)<br>**One-key save** – up to 10 project folders | ![Synced folders](images/synced-folders.png)<br>**Synced folders** – Google Drive, OneDrive, Dropbox and more |
 
 ## Download
 
